@@ -1,0 +1,32 @@
+<div class="logout-section">
+  <h3>Welcome {{this.stoCode}} </h3>
+  <button class="logout-btn" (click)="logout()"> Log out </button>
+</div>
+
+
+<div>
+  <button class="approve-btn" [routerLink]="['/sto-approved-view']">Approved List</button>
+  <button class="rejected-btn" [routerLink]="['/sto-rejected-view']">Rejected List</button>
+</div>
+<h2>Pensioner's List </h2>
+<table>
+  <tr>
+    <th>Pensioner_Id</th>
+    <th>Pensioner_Name</th>
+    <th>Pensioner_Type</th>
+    <th>AstoStatus</th>
+    <th>Details</th>
+  </tr>
+  <tr *ngFor="let pensioner of pensionerDetails | paginate:{ itemsPerPage:pageSize, currentPage:page}">
+    <td>{{pensioner.ppoId}}</td>
+    <td>{{pensioner.ppoName}}</td>
+    <td>{{pensioner.pensionerType}}</td>
+    <td>{{pensioner.astoStatus}}</td>
+    <td>
+      <button (click)="displayDetails(pensioner.ppoId)" class="display-btn">
+        Display
+      </button>
+    </td>
+  </tr>
+  <pagination-controls (pageChange)="onPageChange($event)"></pagination-controls>
+</table>

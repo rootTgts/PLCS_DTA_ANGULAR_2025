@@ -1,0 +1,52 @@
+<div class="form-container">
+  <div></div>
+
+  <div class="login">
+    <div class="login-container">
+      <img src="../../assets/images/TS_Symbol.jpeg" alt="TS Symbol">
+      <h2>Pensioner Live Verification System</h2>
+      <h3>AUDITOR Signin</h3>
+      <form class="login-form" (ngSubmit)="onAstoLogin()">
+        <div class="input-group">
+          <label for="username">User Name</label>
+          <input type="text" id="astousername" name="astousername" [(ngModel)]="aStoCode"   placeholder="Enter your usercode"
+            required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="astopassword" name="astopassword" [(ngModel)]="aStoPassword" placeholder="Enter your password"
+            required>
+        </div>
+        <div class="input-button">
+          <button type="submit" class="login-btn">Login</button>
+        </div>
+      </form>
+    </div>  
+  </div>
+
+  <div class="login">
+    <div class="login-container">
+      <img src="../../assets/images/TS_Symbol.jpeg" alt="TS Symbol">
+      <h2>Pensioner Live Verification System</h2>
+      <h3>ADMIN Signin</h3>
+      <form class="login-form" (ngSubmit)="onLogin()">
+        <div class="input-group">
+          <label for="username">User Name</label>
+          <input type="text" id="username" name="username" [(ngModel)]="stoCode" placeholder="Enter your usercode"
+            required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" [(ngModel)]="password" placeholder="Enter your password"
+            required>
+        </div>
+        <div class="input-button">
+          <button type="submit" class="login-btn">Login</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div></div>
+
+</div>

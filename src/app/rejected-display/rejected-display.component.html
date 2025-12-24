@@ -1,0 +1,39 @@
+<div class="pensioner-details">
+  <h2>{{ pensionerDetails?.ppoName }}'s Details</h2>
+
+  <!-- Pensioner Details Section -->
+  <div>
+    <p><strong id="heading_details">Pensioner ID:</strong> {{ pensionerDetails?.ppoId }}</p>
+    <p><strong id="heading_details">Status:</strong> {{ pensionerDetails?.status }}</p>
+    <p><strong id="heading_details">Pensioner Type:</strong> {{ pensionerDetails?.pensionerType }}</p>
+    <p><strong id="heading_details">Re Married:</strong> {{ pensionerDetails?.reMarried}}</p>
+    <p><strong id="heading_details">Re Employed:</strong> {{ pensionerDetails?.reEmployed }}</p>
+    <p><strong id="heading_details">Drawing any other Pension:</strong> {{ pensionerDetails?.otherPension }}</p>
+  </div>
+
+  <!-- Images Section -->
+  <div class="images-container">
+    <div>
+      <h3>Input Photo</h3>
+      <img *ngIf="inputPhotoBase64" [src]="'data:image/jpeg;base64,' + inputPhotoBase64" alt="Input Photo"
+        style="width: 300px; height: 300px;">
+    </div>
+    <div class="verificaton_status">
+      <p><strong id="heading_details">Photo:</strong> {{ pensionerDetails?.photoMatchStatus }}</p>
+      <p><strong id="heading_details">Photo Match Percentage:</strong> {{ pensionerDetails?.photoMatchScore }}%</p>
+      <img *ngIf="pensionerDetails?.photoMatchScore > 85" src="../../assets/images/tick.png" alt="Tick_Image"
+        id="tick_wrong">
+      <img *ngIf="pensionerDetails?.photoMatchScore <= 85" src="../../assets/images/wrong_image.png" alt="Wrong_Image"
+        id="tick_wrong">
+      <p><strong id="heading_details">Demographic:</strong> {{ pensionerDetails?.dgMatchStatus }}</p>
+    </div>
+    <div>
+      <h3>Department Photo</h3>
+      <img *ngIf="departmentPhotoBase64" [src]="'data:image/jpeg;base64,' + departmentPhotoBase64"
+        alt="Department Photo" style="width: 300px; height: 300px;">
+    </div>
+  </div>
+<!-- 
+  <div class="button-container">
+    <button (click)="GeneratedownloadPDF()">Download</button>
+  </div> -->

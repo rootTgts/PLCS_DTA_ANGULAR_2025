@@ -1,0 +1,39 @@
+h2{
+    color: rgb(241, 48, 48);
+    text-decoration:underline;
+}
+table {
+    width: 100%;
+    text-align: center;
+}
+
+th {
+    background-color: #97743a;
+    height: 30px;
+    color: white;
+}
+tr{
+    height: 30px;
+}
+td{
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+}
+
+tr:nth-child(odd) {
+    background-color: #dad5d5;
+}
+
+tr:nth-child(even) {
+    background-color: #ffffff;
+}
+button{
+    margin: 3px;
+ }
+.display-btn:hover{
+     cursor: pointer;
+     background-color: #e08181;
+     border-radius: 7px;
+     border: none;
+}

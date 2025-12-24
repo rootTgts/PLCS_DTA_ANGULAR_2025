@@ -1,0 +1,111 @@
+ /* Container Styling */
+ .pensioner-details {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+
+    font-family: 'Arial', sans-serif;
+  }
+  
+  /* Heading Styling */
+  .pensioner-details h2 {
+    text-align: center;
+    color: blue;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+  }
+  
+  /* Sub-heading Styling */
+  .pensioner-details h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: rgb(86, 86, 160);
+  }
+  
+  /* Text Content Styling */
+  .pensioner-details {
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+  
+  /* Images Section */
+  .pensioner-details div img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .pensioner-details .images-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+  }
+  .images-container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+  }
+  
+  .button-container {
+    text-align: center;
+
+  }
+  
+  button{
+    padding: 10px 15px;
+    margin: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    background-color: #d8192c;
+    color: white;
+  }
+  button:hover{
+    background-color: #8f363f;
+    cursor: pointer;
+
+  }
+  
+  /* Responsive Design */
+  @media screen and (max-width: 768px) {
+    .pensioner-details {
+      padding: 15px;
+    }
+  
+    .pensioner-details .images-container {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .pensioner-details button {
+      font-size: 0.9rem;
+      padding: 8px 12px;
+    }
+  }
+  #heading_details{
+    color:  rgb(86, 86, 160);
+  }
+    
+/* styling for tick and wrong images */
+  #tick_wrong{
+    width: 40px;
+  } 
+
+  textarea {
+    width: 100%; /* Make the textarea take up the full width */
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+  }
+  #last-submit{
+    display: block;
+    margin: 0 auto; /* Center horizontally */
+    padding: 10px 20px;
+  }

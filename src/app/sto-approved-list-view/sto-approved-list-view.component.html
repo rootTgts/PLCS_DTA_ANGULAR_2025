@@ -1,0 +1,23 @@
+<h2>Pensioner's Approved List </h2>
+<!-- <button (click)="downloadList()" >Download</button> -->
+<table>
+  <tr>
+    <th>Pensioner_Id</th>
+    <th>Pensioner_Name</th>
+    <th>Pensioner_Type</th>
+    <!-- <th>Status</th> -->
+    <th>Details</th>
+  </tr>
+  <tr *ngFor="let pensioner of pensionerDetails | paginate:{ itemsPerPage:pageSize, currentPage:page}">
+    <td>{{pensioner.ppoId}}</td>
+    <td>{{pensioner.ppoName}}</td>
+    <td>{{pensioner.pensionerType}}</td>
+    <!-- <td>{{pensioner.status}}</td> -->
+    <td>
+      <button (click)="verifiedDisplayDetails(pensioner.ppoId)" class="display-btn">
+        Display
+      </button>
+    </td>
+  </tr>
+  <pagination-controls (pageChange)="onPageChange($event)"></pagination-controls>
+</table>

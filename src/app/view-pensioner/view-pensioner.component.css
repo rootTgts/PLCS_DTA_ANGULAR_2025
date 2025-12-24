@@ -1,0 +1,68 @@
+h2{
+    color: rgb(18, 18, 228);
+    text-decoration:underline;
+}
+table {
+    width: 100%;
+    text-align: center;
+}
+
+th {
+    background-color: #97743a;
+    height: 30px;
+    color: white;
+}
+tr{
+    height: 30px;
+}
+td{
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+}
+
+button{
+   margin: 3px;
+}
+.display-btn:hover{
+    cursor: pointer;
+    background-color: #e08181;
+    border-radius: 7px;
+    border: none;
+}
+.approve-btn{
+    background-color: rgb(41, 206, 41);
+    padding: 5px;
+    border: 1px solid rgb(46, 46, 46);
+    color: rgb(38, 38, 245);
+}
+.approve-btn:hover{
+    background-color: rgb(112, 161, 112);
+    border-radius: 7px;
+    cursor: pointer;
+}
+.rejected-btn{
+    background-color: rgb(243, 69, 69);
+    padding: 5px;
+    border: 1px solid rgb(46, 46, 46);
+    color: rgb(52, 52, 250);
+}
+.rejected-btn:hover{
+    background-color: #946969;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.logout-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logout-btn{
+    background-color: rgb(56, 56, 231);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 5px;
+    font-size: medium;
+
+}
