@@ -67,10 +67,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "tpu-admin:build:production"
+              "buildTarget": "tpu-admin:build:production"
             },
             "development": {
-              "browserTarget": "tpu-admin:build:development"
+              "buildTarget": "tpu-admin:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -78,7 +78,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "tpu-admin:build"
+            "buildTarget": "tpu-admin:build"
           }
         },
         "test": {
