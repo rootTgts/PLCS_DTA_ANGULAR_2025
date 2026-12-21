@@ -15,7 +15,7 @@ import { VerifiedDisplayComponent } from './approved-display/verified-display.co
 import { RejectedListViewComponent } from './rejected-list-view/rejected-list-view.component';
 import { RejectedDisplayComponent } from './rejected-display/rejected-display.component';
 import { ToastrModule } from 'ngx-toastr';
-import { HttpClientModule,HttpClient, HTTP_INTERCEPTORS } from '@angular/common/http';
+import { HttpClient, HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { ReTypePasswordComponent } from './re-type-password/re-type-password.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { StoViewPensionerComponent } from './sto-view-pensioner/sto-view-pensioner.component';
@@ -27,52 +27,45 @@ import { StoRejectedDisplayComponent } from './sto-rejected-display/sto-rejected
 import { StoReTypePassComponent } from './sto-re-type-pass/sto-re-type-pass.component';
 import { AuthInterceptorService } from './auth-interceptor.service';
 
-@NgModule({
-  declarations: [
-    AppComponent,
-    SignInStoComponent,
-    ViewPensionerComponent,
-    DisplayPensionerComponent,
-    HeaderComponent,
-    VerifiedListViewComponent,
-    VerifiedDisplayComponent,
-    RejectedListViewComponent,
-    RejectedDisplayComponent,
-    ReTypePasswordComponent,
-    StoViewPensionerComponent,
-    StoDisplayPensionerComponent,
-    StoApprovedListViewComponent,
-    StoApprovedDisplayComponent,
-    StoRejectedListViewComponent,
-    StoRejectedDisplayComponent,
-    StoReTypePassComponent,
-
-  ],
-  imports: [
-    BrowserModule,
-    FormsModule,
-    ReactiveFormsModule,
-    BrowserAnimationsModule,
-    RouterModule,
-    AppRoutingModule,
-    NgxPaginationModule,
-    ToastrModule.forRoot({
-      timeOut: 3000,
-      positionClass: 'toast-top-right', // Options: toast-top-right, toast-bottom-right, etc.
-      preventDuplicates: true,
-      closeButton: true,
-      progressBar: true, // Shows a progress bar
-    }),
-    ToastrModule.forRoot(),
-    HttpClientModule
-  ],
-  providers: [
-            {
-      provide: HTTP_INTERCEPTORS,
-      useClass: AuthInterceptorService,
-      multi: true
-    }
-  ],
-  bootstrap: [AppComponent]
-})
+@NgModule({ declarations: [
+        AppComponent,
+        SignInStoComponent,
+        ViewPensionerComponent,
+        DisplayPensionerComponent,
+        HeaderComponent,
+        VerifiedListViewComponent,
+        VerifiedDisplayComponent,
+        RejectedListViewComponent,
+        RejectedDisplayComponent,
+        ReTypePasswordComponent,
+        StoViewPensionerComponent,
+        StoDisplayPensionerComponent,
+        StoApprovedListViewComponent,
+        StoApprovedDisplayComponent,
+        StoRejectedListViewComponent,
+        StoRejectedDisplayComponent,
+        StoReTypePassComponent,
+    ],
+    bootstrap: [AppComponent], imports: [BrowserModule,
+        FormsModule,
+        ReactiveFormsModule,
+        BrowserAnimationsModule,
+        RouterModule,
+        AppRoutingModule,
+        NgxPaginationModule,
+        ToastrModule.forRoot({
+            timeOut: 3000,
+            positionClass: 'toast-top-right', // Options: toast-top-right, toast-bottom-right, etc.
+            preventDuplicates: true,
+            closeButton: true,
+            progressBar: true, // Shows a progress bar
+        }),
+        ToastrModule.forRoot()], providers: [
+        {
+            provide: HTTP_INTERCEPTORS,
+            useClass: AuthInterceptorService,
+            multi: true
+        },
+        provideHttpClient(withInterceptorsFromDi())
+    ] })
 export class AppModule { }
