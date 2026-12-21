@@ -1,6 +1,6 @@
 <div class = "header">
-    <button class = "back-btn" (click) = "goBack()">Back</button>
-    <h2><h2>Pensioner's Rejected List </h2> </h2>
+  <button class = "back-btn" (click) = "goBack()">Back</button>
+  <h2><h2>Pensioner's Rejected List </h2> </h2>
 </div>
 <!-- <button (click)="downloadList()" >Download</button> -->
 <table>
@@ -11,16 +11,18 @@
     <!-- <th>Status</th> -->
     <th>Details</th>
   </tr>
-  <tr *ngFor="let pensioner of pensionerDetails | paginate:{ itemsPerPage:pageSize, currentPage:page}">
-    <td>{{pensioner.ppoId}}</td>
-    <td>{{pensioner.ppoName}}</td>
-    <td>{{pensioner.pensionerType}}</td>
-    <!-- <td>{{pensioner.status}}</td> -->
-    <td>
-      <button (click)="rejectedDisplayDetails(pensioner.ppoId)" class="display-btn">
-        Display
-      </button>
-    </td>
-  </tr>
+  @for (pensioner of pensionerDetails | paginate:{ itemsPerPage:pageSize, currentPage:page}; track pensioner) {
+    <tr>
+      <td>{{pensioner.ppoId}}</td>
+      <td>{{pensioner.ppoName}}</td>
+      <td>{{pensioner.pensionerType}}</td>
+      <!-- <td>{{pensioner.status}}</td> -->
+      <td>
+        <button (click)="rejectedDisplayDetails(pensioner.ppoId)" class="display-btn">
+          Display
+        </button>
+      </td>
+    </tr>
+  }
   <pagination-controls (pageChange)="onPageChange($event)"></pagination-controls>
 </table>
