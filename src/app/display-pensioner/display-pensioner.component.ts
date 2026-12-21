@@ -5,9 +5,10 @@ import { Location } from '@angular/common';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-display-pensioner',
-  templateUrl: './display-pensioner.component.html',
-  styleUrls: ['./display-pensioner.component.css']
+    selector: 'app-display-pensioner',
+    templateUrl: './display-pensioner.component.html',
+    styleUrls: ['./display-pensioner.component.css'],
+    standalone: false
 })
 export class DisplayPensionerComponent implements OnInit {
   ppoId:string='';

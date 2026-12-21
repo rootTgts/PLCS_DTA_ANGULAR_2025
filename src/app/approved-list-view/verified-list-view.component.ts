@@ -4,9 +4,10 @@ import { DtaServiceService } from '../dta-service.service';
 import { Location } from '@angular/common';
 
 @Component({
-  selector: 'app-verified-list-view',
-  templateUrl: './verified-list-view.component.html',
-  styleUrls: ['./verified-list-view.component.css'],
+    selector: 'app-verified-list-view',
+    templateUrl: './verified-list-view.component.html',
+    styleUrls: ['./verified-list-view.component.css'],
+    standalone: false
 })
 export class VerifiedListViewComponent implements OnInit {
   pensionerDetails:any[]=[];

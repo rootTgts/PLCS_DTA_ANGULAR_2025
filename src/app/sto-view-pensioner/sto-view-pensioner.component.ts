@@ -4,9 +4,10 @@ import { DtaStoServiceService } from '../dta-sto-service.service';
 import { ActivatedRoute } from '@angular/router';
 
 @Component({
-  selector: 'app-sto-view-pensioner',
-  templateUrl: './sto-view-pensioner.component.html',
-  styleUrls: ['./sto-view-pensioner.component.css']
+    selector: 'app-sto-view-pensioner',
+    templateUrl: './sto-view-pensioner.component.html',
+    styleUrls: ['./sto-view-pensioner.component.css'],
+    standalone: false
 })
 export class StoViewPensionerComponent implements OnInit {
 

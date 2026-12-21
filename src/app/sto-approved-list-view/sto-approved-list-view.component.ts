@@ -4,9 +4,10 @@ import { DtaStoServiceService } from '../dta-sto-service.service';
 import { Location } from '@angular/common';
 
 @Component({
-  selector: 'app-sto-approved-list-view',
-  templateUrl: './sto-approved-list-view.component.html',
-  styleUrls: ['./sto-approved-list-view.component.css']
+    selector: 'app-sto-approved-list-view',
+    templateUrl: './sto-approved-list-view.component.html',
+    styleUrls: ['./sto-approved-list-view.component.css'],
+    standalone: false
 })
 export class StoApprovedListViewComponent implements OnInit {
   pensionerDetails:any[]=[];

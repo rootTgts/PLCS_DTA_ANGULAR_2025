@@ -4,9 +4,10 @@ import { DtaStoServiceService } from '../dta-sto-service.service';
 import { Location } from '@angular/common'; 
 
 @Component({
-  selector: 'app-sto-rejected-display',
-  templateUrl: './sto-rejected-display.component.html',
-  styleUrls: ['./sto-rejected-display.component.css']
+    selector: 'app-sto-rejected-display',
+    templateUrl: './sto-rejected-display.component.html',
+    styleUrls: ['./sto-rejected-display.component.css'],
+    standalone: false
 })
 export class StoRejectedDisplayComponent implements OnInit {
   pensionerDetails: any; // To hold the individual pensioner details

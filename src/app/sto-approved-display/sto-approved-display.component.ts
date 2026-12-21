@@ -5,9 +5,10 @@ import { Location } from '@angular/common';
 
 
 @Component({
-  selector: 'app-sto-approved-display',
-  templateUrl: './sto-approved-display.component.html',
-  styleUrls: ['./sto-approved-display.component.css']
+    selector: 'app-sto-approved-display',
+    templateUrl: './sto-approved-display.component.html',
+    styleUrls: ['./sto-approved-display.component.css'],
+    standalone: false
 })
 export class StoApprovedDisplayComponent implements OnInit {
   pensionerDetails: any; // To hold the individual pensioner details

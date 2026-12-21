@@ -5,9 +5,10 @@ import { ToastrService } from 'ngx-toastr';
 import { DtaStoServiceService } from '../dta-sto-service.service';
 
 @Component({
-  selector: 'app-sto-display-pensioner',
-  templateUrl: './sto-display-pensioner.component.html',
-  styleUrls: ['./sto-display-pensioner.component.css']
+    selector: 'app-sto-display-pensioner',
+    templateUrl: './sto-display-pensioner.component.html',
+    styleUrls: ['./sto-display-pensioner.component.css'],
+    standalone: false
 })
 export class StoDisplayPensionerComponent implements OnInit {
   ppoId:string='';

@@ -4,9 +4,10 @@ import { DtaServiceService } from '../dta-service.service';
 import { Location } from '@angular/common'; 
 
 @Component({
-  selector: 'app-rejected-display',
-  templateUrl: './rejected-display.component.html',
-  styleUrls: ['./rejected-display.component.css']
+    selector: 'app-rejected-display',
+    templateUrl: './rejected-display.component.html',
+    styleUrls: ['./rejected-display.component.css'],
+    standalone: false
 })
 export class RejectedDisplayComponent implements OnInit {
   pensionerDetails: any; // To hold the individual pensioner details

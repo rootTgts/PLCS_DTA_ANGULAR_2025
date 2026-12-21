@@ -6,9 +6,10 @@ import { HttpErrorResponse } from '@angular/common/http';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-sto-re-type-pass',
-  templateUrl: './sto-re-type-pass.component.html',
-  styleUrls: ['./sto-re-type-pass.component.css']
+    selector: 'app-sto-re-type-pass',
+    templateUrl: './sto-re-type-pass.component.html',
+    styleUrls: ['./sto-re-type-pass.component.css'],
+    standalone: false
 })
 export class StoReTypePassComponent implements OnInit  {
 

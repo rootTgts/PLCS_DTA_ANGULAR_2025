@@ -13,9 +13,10 @@ export interface AuthDetails {
 
 
 @Component({
-  selector: 'app-sign-in-sto',
-  templateUrl: './sign-in-sto.component.html',
-  styleUrls: ['./sign-in-sto.component.css']
+    selector: 'app-sign-in-sto',
+    templateUrl: './sign-in-sto.component.html',
+    styleUrls: ['./sign-in-sto.component.css'],
+    standalone: false
 })
 export class SignInStoComponent {
 

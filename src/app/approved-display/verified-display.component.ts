@@ -4,9 +4,10 @@ import { DtaServiceService } from '../dta-service.service';
 import { Location } from '@angular/common';
 
 @Component({
-  selector: 'app-verified-display',
-  templateUrl: './verified-display.component.html',
-  styleUrls: ['./verified-display.component.css']
+    selector: 'app-verified-display',
+    templateUrl: './verified-display.component.html',
+    styleUrls: ['./verified-display.component.css'],
+    standalone: false
 })
 export class VerifiedDisplayComponent implements OnInit {
   pensionerDetails: any; // To hold the individual pensioner details

@@ -6,9 +6,10 @@ import { HttpErrorResponse } from '@angular/common/http';
 import { ToastrService } from 'ngx-toastr';
 
 @Component({
-  selector: 'app-re-type-password',
-  templateUrl: './re-type-password.component.html',
-  styleUrls: ['./re-type-password.component.css']
+    selector: 'app-re-type-password',
+    templateUrl: './re-type-password.component.html',
+    styleUrls: ['./re-type-password.component.css'],
+    standalone: false
 })
 export class ReTypePasswordComponent implements OnInit {
 

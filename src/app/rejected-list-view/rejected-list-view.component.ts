@@ -4,9 +4,10 @@ import { DtaServiceService } from '../dta-service.service';
 import { Location } from '@angular/common';
 
 @Component({
-  selector: 'app-rejected-list-view',
-  templateUrl: './rejected-list-view.component.html',
-  styleUrls: ['./rejected-list-view.component.css']
+    selector: 'app-rejected-list-view',
+    templateUrl: './rejected-list-view.component.html',
+    styleUrls: ['./rejected-list-view.component.css'],
+    standalone: false
 })
 export class RejectedListViewComponent implements OnInit {
   pensionerDetails:any[]=[];

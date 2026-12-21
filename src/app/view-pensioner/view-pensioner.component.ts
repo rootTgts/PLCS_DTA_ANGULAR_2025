@@ -5,9 +5,10 @@ import { ActivatedRoute } from '@angular/router';
 
 
 @Component({
-  selector: 'app-view-pensioner',
-  templateUrl: './view-pensioner.component.html',
-  styleUrls: ['./view-pensioner.component.css']
+    selector: 'app-view-pensioner',
+    templateUrl: './view-pensioner.component.html',
+    styleUrls: ['./view-pensioner.component.css'],
+    standalone: false
 })
 export class ViewPensionerComponent implements OnInit {
 
