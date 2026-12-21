@@ -24,6 +24,7 @@ export class StoDisplayPensionerComponent implements OnInit {
         private router: Router,
         private _location: Location,
         private toastr: ToastrService,
+        private location: Location
   ) { }
 
   ngOnInit(): void {
@@ -103,5 +104,8 @@ export class StoDisplayPensionerComponent implements OnInit {
       }
       Back():void{
         this._location.back();
+      }
+      goBack(){
+        this.location.back();
       }
 }

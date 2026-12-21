@@ -1,7 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { DtaStoServiceService } from '../dta-sto-service.service';
-
+import { Location } from '@angular/common'; 
 
 
 @Component({
@@ -20,6 +20,7 @@ export class StoApprovedDisplayComponent implements OnInit {
   constructor(
         private activatedRoute: ActivatedRoute,
         private pensionerService: DtaStoServiceService,
+        private location: Location
   ) { }
 
   ngOnInit(): void {
@@ -68,4 +69,9 @@ export class StoApprovedDisplayComponent implements OnInit {
     a.click();
     window.URL.revokeObjectURL(url); // Clean up
   }
+
+  goBack(){
+    this.location.back();
+  }
+
 }

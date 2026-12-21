@@ -8,8 +8,8 @@ import { AuthDetails } from './sign-in-sto/sign-in-sto.component';
 })
 export class DtaStoServiceService {
   
-   private baseUrl = 'https://plcsdta.telangana.gov.in/api/';
- //private baseUrl = 'http://10.167.80.135:9092/stg/api/';
+   // private baseUrl = 'https://plcsdta.telangana.gov.in/api/';
+ private baseUrl = 'http://10.167.80.135:9092/api/';
 
 // 'https://plcsdta.telangana.gov.in/stg/api/'  //staging live url
 // 'http://10.167.80.135:9092/stg/api/'  //staging local url

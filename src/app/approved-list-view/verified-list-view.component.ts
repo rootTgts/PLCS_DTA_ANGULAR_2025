@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { DtaServiceService } from '../dta-service.service';
+import { Location } from '@angular/common';
 
 @Component({
   selector: 'app-verified-list-view',
@@ -19,7 +20,8 @@ export class VerifiedListViewComponent implements OnInit {
 
   constructor(
     private router:Router,
-    private dtaservice:DtaServiceService
+    private dtaservice:DtaServiceService,
+    private location:Location
   ) { }
 
   ngOnInit(): void {
@@ -57,6 +59,10 @@ fetchPensionerDetails(): void {
   verifiedDisplayDetails(ppoId:string):any {
     this.router.navigate(['verified-display',ppoId]); 
     
+  }
+
+  goBack(){
+    this.location.back()
   }
 
   // downloadList() {

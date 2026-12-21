@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { DtaStoServiceService } from '../dta-sto-service.service';
+import { Location } from '@angular/common'; 
 
 @Component({
   selector: 'app-sto-rejected-display',
@@ -18,6 +19,7 @@ export class StoRejectedDisplayComponent implements OnInit {
   constructor(
         private activatedRoute: ActivatedRoute,
         private pensionerService: DtaStoServiceService,
+        private location: Location
   ) { }
 
   ngOnInit(): void {
@@ -65,6 +67,9 @@ export class StoRejectedDisplayComponent implements OnInit {
     a.download = filename;
     a.click();
     window.URL.revokeObjectURL(url); // Clean up
+  }
+  goBack(){
+    this.location.back();
   }
   }
 

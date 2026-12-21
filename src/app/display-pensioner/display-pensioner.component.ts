@@ -24,6 +24,7 @@ export class DisplayPensionerComponent implements OnInit {
     private router: Router,
     private _location: Location,
     private toastr: ToastrService,
+    private location: Location
   ) { }
 
 
@@ -109,4 +110,8 @@ export class DisplayPensionerComponent implements OnInit {
     Back():void{
       this._location.back();
     }
+    goBack(){
+      this.location.back();
+    }
+
 }

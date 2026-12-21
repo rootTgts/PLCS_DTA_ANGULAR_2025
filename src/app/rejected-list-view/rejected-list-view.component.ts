@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { DtaServiceService } from '../dta-service.service';
+import { Location } from '@angular/common';
 
 @Component({
   selector: 'app-rejected-list-view',
@@ -19,7 +20,8 @@ export class RejectedListViewComponent implements OnInit {
 
   constructor(
     private router:Router,
-    private dtaservice:DtaServiceService
+    private dtaservice:DtaServiceService,
+    private location:Location
   ) { }
 
   ngOnInit(): void {
@@ -56,6 +58,10 @@ export class RejectedListViewComponent implements OnInit {
   rejectedDisplayDetails(ppoId:string):any {
     this.router.navigate(['rejected-display',ppoId]); 
     
+  }
+
+  goBack(){
+    this.location.back();
   }
 
   // downloadList() {

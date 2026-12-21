@@ -1,6 +1,12 @@
+<div class = "header">
+    <button class = "back-btn" (click) = "goBack()" >
+    Back
+    </button>
+     <h2>{{ pensionerDetails?.ppoName }}'s Details</h2>
+  </div>
+  
 <div class="pensioner-details">
-  <h2>{{ pensionerDetails?.ppoName }}'s Details</h2>
-
+  
   <!-- Pensioner Details Section -->
   <div>
     <p><strong id="heading_details">PPO ID:</strong> {{ pensionerDetails?.ppoId }}</p>

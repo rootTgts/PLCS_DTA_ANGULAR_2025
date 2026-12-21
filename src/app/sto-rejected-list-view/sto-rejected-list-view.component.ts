@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
 import { DtaStoServiceService } from '../dta-sto-service.service';
+import { Location } from '@angular/common';
 
 @Component({
   selector: 'app-sto-rejected-list-view',
@@ -19,7 +20,8 @@ export class StoRejectedListViewComponent implements OnInit {
 
   constructor(
       private router:Router,
-      private dtaservice:DtaStoServiceService
+      private dtaservice:DtaStoServiceService,
+      private location:Location
   ) { }
 
   ngOnInit(): void {
@@ -55,6 +57,10 @@ export class StoRejectedListViewComponent implements OnInit {
   rejectedDisplayDetails(ppoId:string):any {
     this.router.navigate(['sto-rejected-display',ppoId]); 
     
+  }
+
+  goBack(){
+    this.location.back();
   }
 
 

@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { DtaServiceService } from '../dta-service.service';
+import { Location } from '@angular/common'; 
 
 @Component({
   selector: 'app-rejected-display',
@@ -18,6 +19,7 @@ export class RejectedDisplayComponent implements OnInit {
   constructor(
     private activatedRoute: ActivatedRoute,
     private pensionerService: DtaServiceService,
+    private location: Location
   ) { }
 
   ngOnInit(): void {
@@ -65,5 +67,8 @@ export class RejectedDisplayComponent implements OnInit {
     a.download = filename;
     a.click();
     window.URL.revokeObjectURL(url); // Clean up
+  }
+  goBack(){
+    this.location.back();
   }
 }
